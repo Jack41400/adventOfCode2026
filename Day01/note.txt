@@ -1,0 +1,25 @@
+Dusty Shed: Notes
+
+Bad weather -- no flight supply deliveries
+Christmas train, old rail network
+
+*Return by DEC 12 with supplies*
+
+6 types of things Elves need to find and load on train.
+Crates, tanks, boxes, bins -> labeled with ID Number of type they contain.
+
+List of each container ID (puzzle input)
+Unknown IDs
+
+Identify the most common IDs in list.
+
+See IDList.txt for plain text of my personal list. 
+
+you can see my program to find the answer in Attempt.python
+
+Here is my answer for the top 3 IDs.
+[(196, 7), (547, 6), (403, 6)]
+
+When multiplied together as instructed it returns: 43,206,436
+
+This is correct.
