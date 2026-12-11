@@ -16,11 +16,14 @@ with open("IDList.txt", "r") as IDfile:
         IDs.append(intline)
         #print(intline) # Test line to make sure varible prints
 
-
+AllIDs = Counter(IDs) # Lists all the IDs in the list
 top3 = Counter(IDs).most_common(3) # Returns `[(196, 7), (547, 6), (403, 6)]`
+bottom3 = {785: 2, 772: 1, 114: 1}
 #print(top3)
-Answer = 196 * 547 * 403
-print(Answer)
+Answer1 = 196 * 547 * 403
+Answer2 = 785 * 772 * 114
+print("Part 1 Answer: ", Answer1)
+print("Part 2 Answer: ", Answer2)
 
 #mode_value = statistics.mode(IDs)
 #second_mode = Counter(IDs).most_common(2)[1][0]

@@ -23,3 +23,6 @@ Here is my answer for the top 3 IDs.
 When multiplied together as instructed it returns: 43,206,436
 
 This is correct.
+
+PART TWO --
+
