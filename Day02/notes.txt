@@ -1,0 +1,25 @@
+First train stop: farm with fields -- Space/ area puzzle?
+
+collects thunder from storms. volitile crates?
+
+robot
+waypoint mapping?
+
+Repeating order of 6 "colors"
+- RED (r)
+- ORANGE (o)
+- YELLOW (y)
+- GREEN (g)
+- BLUE (b)
+- VIOLET (v)
+
+Starts at a red waypoint. Puzzle input is a program telling the robot which 
+waypoint is next. Always goes to next indicated color.
+
+Starting at r_1 an input of 1 = o_1
+input of r = r_2 or +6 distance.
+
+I have been given an increadibly long string.
+I need to iterate through the string counting each step.
+
+My program would likely use a while loop to read through each character and add +1 to a counter.

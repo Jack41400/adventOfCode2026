@@ -1,4 +1,4 @@
-# Advent of Code 2026
+# Advent of Code 2026 - Day 1
 # Need to sort Container IDs to find the 3 most common IDs in large list.
 # Start by importing txt file with ONLY IDs
 # Rank ID numbers by most to least common
